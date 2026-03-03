@@ -9,18 +9,15 @@ public class Student
 
     public string Name => _name;
 
-    private List<Course> _enrolledCourses = new List<Course>();
+    public List<Course> EnrolledCourses = new List<Course>();
 
-    public List<Course> EnrolledCourses
-    {
-        get => _enrolledCourses;
-    }
+    
 
     public Student(int id, string name, List<Course> enrolledCourses)
     {
         _id = id;
         _name = name;
-        _enrolledCourses = enrolledCourses;
+        EnrolledCourses = enrolledCourses;
     }
 
     public string GetInfo()
