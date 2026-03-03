@@ -14,6 +14,11 @@ class Program
         university.RegisterStudent("Rostik");
         university.RegisterStudent("Ignat");
         university.ShowStudents();
+        
+        
+        university.ShowCourses(); // method for showing all courses of university
+        university.ShowCoursesOfStudent(2);// method for showing students course(student by his id)
+        university.ShowHistory(); // method for showing history
 
     }
 }

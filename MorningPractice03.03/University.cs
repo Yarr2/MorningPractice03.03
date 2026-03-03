@@ -87,4 +87,26 @@ public class University
             Console.WriteLine(student.GetInfo());
         }
     }
+
+    public void ShowCoursesOfStudent(int id)
+    {
+        if (!_students.TryGetValue(id, out Student student))
+        {
+            throw new Exception("University doesn't have this student");
+        }
+
+        Console.WriteLine($"Courses of {student.Name} with id - {id}");
+        foreach (Course course in student.EnrolledCourses)
+        {
+            Console.WriteLine(course.GetInfo());
+        }
+    }
+
+    public void ShowHistory()
+    {
+        foreach (string text in _historyOfEnrollments)
+        {
+            Console.WriteLine(text);
+        }
+    }
 }
